@@ -20213,6 +20213,53 @@
         ]
     },
     {
+        "addedAt": "2026-12-10T14:21:20",
+        "audienceRating": 8.1,
+        "audienceRatingImage": "imdb://image.rating",
+        "contentRating": "16+",
+        "duration": 706073,
+        "durationHuman": "12 mins",
+        "editionTitle": null,
+        "guid": "plex://movie/5d776ce896b655001fe3ae4b",
+        "hasCreditsMarker": true,
+        "locations": [
+            "/mnt/opelis4/Dimensions of Dialogue (1983).avi"
+        ],
+        "originalTitle": "Možnosti dialogu",
+        "originallyAvailableAt": "1983-01-25",
+        "rating": null,
+        "ratingImage": null,
+        "ratingKey": 11983,
+        "studio": "Krátký film Praha – Studio Jiřího Trnky",
+        "summary": "Three surreal depictions of failures of communication that occur on all levels of human society.",
+        "tagline": null,
+        "thumbFile": "Movie - Dimensions of Dialogue [11983].resources/Dimensions of Dialogue [11983].thumb.jpg",
+        "title": "Dimensions of Dialogue",
+        "titleSort": "Dimensions of Dialogue",
+        "type": "movie",
+        "userRating": null,
+        "year": 1983,
+        "media": [
+            {
+                "aspectRatio": 1.66,
+                "audioChannels": 2,
+                "audioCodec": "pcm",
+                "audioProfile": "pcm_s16le",
+                "bitrate": 1996,
+                "container": "avi",
+                "duration": 706073,
+                "hdr": false,
+                "height": 320,
+                "isOptimizedVersion": false,
+                "videoCodec": "mpeg4",
+                "videoFrameRate": "NTSC",
+                "videoProfile": null,
+                "videoResolution": "sd",
+                "width": 480
+            }
+        ]
+    },
+    {
         "addedAt": "2024-05-23T10:19:51",
         "audienceRating": 9.0,
         "audienceRatingImage": "rottentomatoes://image.rating.upright",
@@ -25661,6 +25708,53 @@
         ]
     },
     {
+        "addedAt": "2026-12-10T14:21:21",
+        "audienceRating": 9.0,
+        "audienceRatingImage": "rottentomatoes://image.rating.upright",
+        "contentRating": null,
+        "duration": 5775168,
+        "durationHuman": "1 hr 36 mins",
+        "editionTitle": null,
+        "guid": "plex://movie/5d776d1351dd69001fe3fbe6",
+        "hasCreditsMarker": true,
+        "locations": [
+            "/mnt/opelis4/Faust (1994) [1080p] [BluRay] [5.1] [YTS.MX]/Faust.1994.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4"
+        ],
+        "originalTitle": "Lekce Faust",
+        "originallyAvailableAt": "1994-09-23",
+        "rating": 7.0,
+        "ratingImage": "rottentomatoes://image.rating.ripe",
+        "ratingKey": 11979,
+        "studio": "BBC",
+        "summary": "A very free adaptation of Marlowe's 'Doctor Faustus', Goethe's 'Faust' and various other treatments of the old legend of the man who sold his soul to the devil. Svankmajer's Faust is a nondescript man who, after being lured by a strange map into a sinister puppet theatre, finds himself immersed in an indescribably weird version of the play, blending live actors, clay model animation and giant puppets.",
+        "tagline": null,
+        "thumbFile": "Movie - Faust [11979].resources/Faust [11979].thumb.jpg",
+        "title": "Faust",
+        "titleSort": "Faust",
+        "type": "movie",
+        "userRating": null,
+        "year": 1994,
+        "media": [
+            {
+                "aspectRatio": 1.33,
+                "audioChannels": 6,
+                "audioCodec": "aac",
+                "audioProfile": "lc",
+                "bitrate": 2638,
+                "container": "mp4",
+                "duration": 5775168,
+                "hdr": false,
+                "height": 1080,
+                "isOptimizedVersion": false,
+                "videoCodec": "h264",
+                "videoFrameRate": "24p",
+                "videoProfile": "high",
+                "videoResolution": "1080",
+                "width": 1480
+            }
+        ]
+    },
+    {
         "addedAt": "2026-06-22T00:24:12",
         "audienceRating": 7.9,
         "audienceRatingImage": "rottentomatoes://image.rating.upright",
@@ -29236,6 +29330,53 @@
                 "videoProfile": "high",
                 "videoResolution": "1080",
                 "width": 1438
+            }
+        ]
+    },
+    {
+        "addedAt": "2026-12-10T14:21:21",
+        "audienceRating": 8.4,
+        "audienceRatingImage": "rottentomatoes://image.rating.upright",
+        "contentRating": "R",
+        "duration": 6154656,
+        "durationHuman": "1 hr 43 mins",
+        "editionTitle": null,
+        "guid": "plex://movie/62ab4cd48f2a4fd01198f044",
+        "hasCreditsMarker": true,
+        "locations": [
+            "/mnt/opelis4/Girl In The Picture (2022) [1080p] [WEBRip] [5.1] [YTS.MX]/Girl.In.The.Picture.2022.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4"
+        ],
+        "originalTitle": null,
+        "originallyAvailableAt": "2022-07-06",
+        "rating": 9.6,
+        "ratingImage": "rottentomatoes://image.rating.ripe",
+        "ratingKey": 11980,
+        "studio": "All3Media America",
+        "summary": "A young mother's mysterious death and her son's subsequent kidnapping blow open a decades-long mystery about the woman's true identity and the murderous federal fugitive at the center of it all.",
+        "tagline": "Her identity was a mystery to everyone. Even her.",
+        "thumbFile": "Movie - Girl in the Picture [11980].resources/Girl in the Picture [11980].thumb.jpg",
+        "title": "Girl in the Picture",
+        "titleSort": "Girl in the Picture",
+        "type": "movie",
+        "userRating": null,
+        "year": 2022,
+        "media": [
+            {
+                "aspectRatio": 1.78,
+                "audioChannels": 6,
+                "audioCodec": "aac",
+                "audioProfile": "lc",
+                "bitrate": 2639,
+                "container": "mp4",
+                "duration": 6154656,
+                "hdr": false,
+                "height": 1080,
+                "isOptimizedVersion": false,
+                "videoCodec": "h264",
+                "videoFrameRate": "24p",
+                "videoProfile": "high",
+                "videoResolution": "1080",
+                "width": 1920
             }
         ]
     },

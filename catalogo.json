@@ -33086,6 +33086,53 @@
         ]
     },
     {
+        "addedAt": "2026-12-16T01:38:50",
+        "audienceRating": 9.2,
+        "audienceRatingImage": "rottentomatoes://image.rating.upright",
+        "contentRating": "Not Rated",
+        "duration": 6262298,
+        "durationHuman": "1 hr 44 mins",
+        "editionTitle": null,
+        "guid": "plex://movie/5d776837e6d55c002040da2f",
+        "hasCreditsMarker": false,
+        "locations": [
+            "/mnt/opelis4/Harvey (1950) [BluRay] [1080p] [YTS.AM]/Harvey.1950.1080p.BluRay.x264-[YTS.AM].mp4"
+        ],
+        "originalTitle": null,
+        "originallyAvailableAt": "1950-12-04",
+        "rating": 9.0,
+        "ratingImage": "rottentomatoes://image.rating.ripe",
+        "ratingKey": 12002,
+        "studio": "Universal International Pictures",
+        "summary": "The classic stage hit gets the Hollywood treatment in the story of Elwood P. Dowd who makes friends with a spirit taking the form of a human-sized rabbit named Harvey that only he sees (and a few privileged others on occasion also.) After his sister tries to commit him to a mental institution, a comedy of errors ensues. Elwood and Harvey become the catalysts for a family mending its wounds and for romance blossoming in unexpected places.",
+        "tagline": "The Wonderful Pulitzer Prize Play … becomes one of the Great Motion Pictures of our Time!",
+        "thumbFile": "Movie - Harvey [12002].resources/Harvey [12002].thumb.jpg",
+        "title": "Harvey",
+        "titleSort": "Harvey",
+        "type": "movie",
+        "userRating": null,
+        "year": 1950,
+        "media": [
+            {
+                "aspectRatio": 1.33,
+                "audioChannels": 2,
+                "audioCodec": "aac",
+                "audioProfile": "lc",
+                "bitrate": 2274,
+                "container": "mp4",
+                "duration": 6262298,
+                "hdr": false,
+                "height": 1072,
+                "isOptimizedVersion": false,
+                "videoCodec": "h264",
+                "videoFrameRate": "24p",
+                "videoProfile": "high",
+                "videoResolution": "1080",
+                "width": 1456
+            }
+        ]
+    },
+    {
         "addedAt": "2023-01-10T19:56:59",
         "audienceRating": 7.7,
         "audienceRatingImage": "rottentomatoes://image.rating.upright",

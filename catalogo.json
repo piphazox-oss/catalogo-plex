@@ -25661,6 +25661,53 @@
         ]
     },
     {
+        "addedAt": "2026-12-17T22:21:52",
+        "audienceRating": 5.2,
+        "audienceRatingImage": "rottentomatoes://image.rating.spilled",
+        "contentRating": null,
+        "duration": 6352120,
+        "durationHuman": "1 hr 46 mins",
+        "editionTitle": null,
+        "guid": "plex://movie/5d776836880197001ec939b5",
+        "hasCreditsMarker": true,
+        "locations": [
+            "/mnt/opelis4/Fatherland (1994) [1080p] [BluRay] [YTS.MX]/Fatherland.1994.1080p.BluRay.x264.AAC-[YTS.MX].mp4"
+        ],
+        "originalTitle": null,
+        "originallyAvailableAt": "1994-11-26",
+        "rating": 5.0,
+        "ratingImage": "rottentomatoes://image.rating.rotten",
+        "ratingKey": 12076,
+        "studio": "HBO",
+        "summary": "In April 1964, twenty years after the Nazis won World War II, S.S. officer Xavier March uncovers a plot to eliminate the attendees of the Wannsee Conference so that Germany can establish better relations with the United States.",
+        "tagline": "What if D-Day had failed? What if the Nazis had won the war? What if Hitler had lived?",
+        "thumbFile": "Movie - Fatherland [12076].resources/Fatherland [12076].thumb.jpg",
+        "title": "Fatherland",
+        "titleSort": "Fatherland",
+        "type": "movie",
+        "userRating": null,
+        "year": 1994,
+        "media": [
+            {
+                "aspectRatio": 1.33,
+                "audioChannels": 2,
+                "audioCodec": "aac",
+                "audioProfile": "lc",
+                "bitrate": 2383,
+                "container": "mp4",
+                "duration": 6352120,
+                "hdr": false,
+                "height": 1080,
+                "isOptimizedVersion": false,
+                "videoCodec": "h264",
+                "videoFrameRate": "PAL",
+                "videoProfile": "high",
+                "videoResolution": "1080",
+                "width": 1440
+            }
+        ]
+    },
+    {
         "addedAt": "2026-06-24T07:15:42",
         "audienceRating": 9.1,
         "audienceRatingImage": "rottentomatoes://image.rating.upright",

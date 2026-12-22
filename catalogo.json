@@ -49810,6 +49810,53 @@
         ]
     },
     {
+        "addedAt": "2026-12-21T22:42:41",
+        "audienceRating": 5.2,
+        "audienceRatingImage": "imdb://image.rating",
+        "contentRating": null,
+        "duration": 960500,
+        "durationHuman": "16 mins",
+        "editionTitle": null,
+        "guid": "plex://movie/5d776a3b9ab54400214fc7c1",
+        "hasCreditsMarker": false,
+        "locations": [
+            "/mnt/opelis4/MINIATURES MANY BERLIN ARTISTS IN HOISDORF (1983).mkv"
+        ],
+        "originalTitle": "Miniaturen – Viele Berliner Künstler in Hoisdorf",
+        "originallyAvailableAt": "1983-09-24",
+        "rating": null,
+        "ratingImage": null,
+        "ratingKey": 12098,
+        "studio": null,
+        "summary": "On a weekend in June 1983, in what was deemed a \"country outing,\" an impressive number of Berlin-based artists went to a small German village to give the local residents a taste of Berlin's avant-garde art scene. Back in Berlin, the footage was manipulated to produce an \"experimental examination.\"",
+        "tagline": null,
+        "thumbFile": "Movie - Miniatures_ Many Berlin Artists in Hoisdorf [12098].resources/Miniatures_ Many Berlin Artists in Hoisdorf [12098].thumb.jpg",
+        "title": "Miniatures: Many Berlin Artists in Hoisdorf",
+        "titleSort": "Miniatures: Many Berlin Artists in Hoisdorf",
+        "type": "movie",
+        "userRating": null,
+        "year": 1983,
+        "media": [
+            {
+                "aspectRatio": 1.78,
+                "audioChannels": 2,
+                "audioCodec": "aac",
+                "audioProfile": "lc",
+                "bitrate": 2664,
+                "container": "mkv",
+                "duration": 960500,
+                "hdr": false,
+                "height": 1080,
+                "isOptimizedVersion": false,
+                "videoCodec": "h264",
+                "videoFrameRate": "NTSC",
+                "videoProfile": "high",
+                "videoResolution": "1080",
+                "width": 1920
+            }
+        ]
+    },
+    {
         "addedAt": "2025-01-30T15:40:39",
         "audienceRating": 9.7,
         "audienceRatingImage": "rottentomatoes://image.rating.upright",
